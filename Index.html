@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mahir Melkamzer | WILLIAM TECH</title>
+<meta name="description" content="Mahir Melkamzer builds websites as WILLIAM TECH and is learning cybersecurity and AI.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#050a24;--blue:#2447ff;--cyan:#4df3ff;--lime:#c9ff47;--paper:#eef2ff}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:#fff;font:16px/1.6 system-ui,sans-serif;padding-bottom:90px}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+section{padding:80px max(6%,calc((100% - 1050px)/2));position:relative}
+h1{font-size:clamp(2.4rem,13.5vw,9rem);line-height:.88;letter-spacing:-.04em;font-weight:900}
+h1 span{display:block;animation:rise 1s both}
+h1 span+span{color:transparent;-webkit-text-stroke:2px #fff;animation-delay:.2s}
+h2{font-size:clamp(2.4rem,11vw,5rem);line-height:1;letter-spacing:-.03em;margin-bottom:28px}
+@keyframes rise{from{opacity:0;transform:translateY(60px) skewY(6deg)}}
+.hero{min-height:100vh;background:var(--blue);display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.hero p{max-width:34ch;font-size:1.15rem;margin:24px 0}
+.orb{position:absolute;right:-90px;top:30px;width:300px;height:300px;border-radius:50%;background:conic-gradient(var(--cyan),var(--lime),var(--blue),var(--cyan));animation:spin 9s linear infinite;-webkit-mask:radial-gradient(transparent 45%,#000 46%);mask:radial-gradient(transparent 45%,#000 46%)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero>:not(.orb){position:relative}
+.btn{display:inline-block;background:var(--lime);color:var(--ink);font:800 1rem system-ui,sans-serif;padding:14px 24px;border:0;border-radius:40px;cursor:pointer;margin:0 8px 10px 0;transition:transform .2s}
+.btn:hover,.btn:active{transform:scale(1.07) rotate(-2deg)}
+.line{background:transparent;color:inherit;border:2px solid}
+.band{overflow:hidden;white-space:nowrap;background:var(--lime);color:var(--ink);font:900 1.6rem system-ui,sans-serif;padding:10px 0}
+.band div{display:inline-block;animation:run 16s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+.paper{background:var(--paper);color:var(--ink)}
+.bento{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bento>div{background:#fff;border-radius:24px;padding:20px;min-width:0;overflow-wrap:anywhere}
+.bento .wide{grid-column:span 2}
+.bento .b{background:var(--blue);color:#fff}.bento .d{background:var(--ink);color:#fff}.bento .c{background:var(--cyan)}
+.bento h3{font-size:1.3rem;line-height:1.2}
+.stack{position:sticky;top:20px;min-height:380px;border-radius:30px;padding:30px;margin-bottom:40px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;box-shadow:0 -12px 30px #0008}
+.stack:nth-of-type(2){top:42px}.stack:nth-of-type(3){top:64px}
+.stack b{font-size:5rem;line-height:1;margin-bottom:auto}
+.stack h3{font-size:2rem;line-height:1.1;margin:12px 0}.stack p{margin-bottom:18px}
+.row{border-top:2px solid #ffffff33;padding:18px 0;display:flex;justify-content:space-between;gap:16px;font-size:1.25rem;font-weight:800;transition:padding .2s,color .2s}
+.row small{font-weight:400;font-size:.9rem;opacity:.75;text-align:right}
+.row:hover{padding-left:14px;color:var(--lime)}
+.tool{background:#000b;border:2px solid var(--cyan);border-radius:24px;padding:22px;margin-top:20px}
+input{width:100%;font:inherit;padding:14px;border-radius:12px;border:2px solid #4df3ff66;background:#0b1440;color:#fff;margin:12px 0}
+meter{width:100%;height:20px}
+#out{font-family:monospace;color:var(--lime);white-space:pre-wrap;min-height:5em}
+nav{position:fixed;z-index:9;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));width:min(94%,480px);display:flex;justify-content:space-around;background:#050a24f2;border:1px solid #ffffff44;border-radius:40px;padding:8px}
+nav a{padding:8px 6px;border-radius:30px;font-size:clamp(.68rem,3.1vw,.85rem);font-weight:700}
+nav a.on{background:var(--lime);color:var(--ink)}
+#bar{position:fixed;z-index:9;top:0;left:0;height:4px;width:0;background:var(--cyan)}
+.js .rv{opacity:0;translate:0 50px;transition:opacity .7s,translate .7s}.js .rv.in{opacity:1;translate:none}
+@media(min-width:800px){.bento{grid-template-columns:repeat(4,1fr)}.orb{width:480px;height:480px;right:6%;top:18%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#work">Work</a><a href="#services">Services</a><a href="#lab">Lab</a><a href="#contact">Contact</a></nav>
+<main>
+<section id="home" class="hero">
+<div class="orb" aria-hidden="true"></div>
+<b>WILLIAM TECH</b>
+<h1><span>MAHIR</span><span>MELKAMZER</span></h1>
+<p>Building digital futures through technology, AI and security.</p>
+<div><a class="btn" href="#work">See my work</a><a class="btn line" href="#contact">Contact me</a></div>
+</section>
+<div class="band" aria-hidden="true"><div id="band">CODE ✦ CREATE ✦ SECURE ✦ INNOVATE ✦ </div></div>
+
+<section id="about" class="paper">
+<h2>Who I am</h2>
+<div class="bento">
+<div class="wide b rv"><h3>Website developer and cybersecurity learner</h3><p>I am passionate about building new digital experiences with modern technology and AI.</p></div>
+<div class="rv"><h3>Web</h3><p>HTML, CSS, JavaScript, responsive design</p></div>
+<div class="c rv"><h3>AI</h3><p>AI-assisted development and research</p></div>
+<div class="d rv"><h3>Security</h3><p>Fundamentals and defense, still learning</p></div>
+<div class="rv"><h3>Data and tools</h3><p>Database basics, GitHub, UI/UX design</p></div>
+<div class="wide c rv"><h3>My vision</h3><p>Grow WILLIAM TECH into a trusted name for useful, secure websites.</p></div>
+<div class="wide rv"><h3>Achievements</h3><p>Three live project sites. Verified certificates coming soon.</p></div>
+</div>
+</section>
+
+<section id="work">
+<h2>My work</h2>
+<article class="stack" style="background:var(--blue)"><b aria-hidden="true">Aa ፊ</b><h3>Marvel Language Academy</h3><p>Language academy and charity website in Dessie. Built with HTML, CSS and JavaScript.</p><a class="btn" target="_blank" rel="noopener noreferrer" href="https://mahirwilliam39-sys.github.io/MARVEL-LANGUAGE-ACADEMY-/">View live project</a></article>
+<article class="stack" style="background:#087f78"><b aria-hidden="true">&lt;/&gt;</b><h3>William Website Shop</h3><p>Web studio with packages and a design preview. Built with HTML, CSS and JavaScript.</p><a class="btn" target="_blank" rel="noopener noreferrer" href="https://mahirwilliam39-sys.github.io/WILLIAM-DEVELOPER/">View live project</a></article>
+<article class="stack" style="background:#6a2cd8"><b aria-hidden="true">{ }</b><h3>Older William Developer</h3><p>Earlier shop with lessons and a code lab. Built with HTML, CSS and JavaScript.</p><a class="btn" target="_blank" rel="noopener noreferrer" href="https://mahirwilliam39-sys.github.io/WILLIAM-WEB-DEVELOPER-/">View live project</a></article>
+</section>
+
+<section id="services">
+<h2>What I can build</h2>
+<div class="row rv">Business websites<small>Present your company</small></div>
+<div class="row rv">Portfolios<small>Show your work</small></div>
+<div class="row rv">Landing pages<small>One page, one goal</small></div>
+<div class="row rv">Academy websites<small>Courses and information</small></div>
+<div class="row rv">Redesign<small>Refresh an old site</small></div>
+<div class="row rv">AI-assisted websites<small>Built with AI support</small></div>
+<div class="row rv">Database-connected sites<small>Basic features, hosted database</small></div>
+<h2 style="margin-top:60px">How we work</h2>
+<div class="row rv">1. Listen<small>Goals, price, date</small></div>
+<div class="row rv">2. Design<small>Layout and style</small></div>
+<div class="row rv">3. Build<small>Code and test</small></div>
+<div class="row rv">4. Launch<small>Publish and hand over</small></div>
+</section>
+
+<section id="lab" style="background:#0a1240">
+<h2>Try the lab</h2>
+<div class="tool"><h3><label for="pw">Password strength checker</label></h3><p>Try a made-up password. It stays on your device.</p><input id="pw" type="password" autocomplete="off"><meter id="meter" min="0" max="5" low="3" high="4" optimum="5" value="0"></meter><p id="verdict" role="status">Type to check.</p></div>
+<div class="tool"><h3><label for="cmd">WILLIAM terminal</label></h3><div id="out" role="log">Type help and press Enter.</div><input id="cmd" autocomplete="off" autocapitalize="off" enterkeyhint="go"></div>
+</section>
+
+<section id="contact" style="background:var(--blue)">
+<h2>Let’s build something</h2>
+<p style="margin-bottom:24px">Tell me about your idea.</p>
+<a class="btn" target="_blank" rel="noopener noreferrer" href="https://t.me/Alven91">Start a project on Telegram</a>
+<a class="btn line" target="_blank" rel="noopener noreferrer" href="https://github.com/mahirwilliam39-sys">GitHub</a>
+<div id="more"></div>
+<p style="margin-top:50px">© <span id="yr"></span> Mahir Melkamzer, WILLIAM TECH</p>
+</section>
+</main>
+<script>
+// EDIT: paste links to show these buttons (email like mailto:you@example.com)
+const MORE={Instagram:"",Email:"",LinkedIn:""};
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+document.documentElement.classList.add('js');
+$('#yr').textContent=new Date().getFullYear();
+$('#band').textContent=$('#band').textContent.repeat(6);
+for(const[n,u]of Object.entries(MORE))if(u){const a=document.createElement('a');a.className='btn line';a.textContent=n;a.href=u;a.target='_blank';a.rel='noopener noreferrer';$('#more').append(a)}
+
+if(window.IntersectionObserver){const o=new IntersectionObserver(l=>l.forEach(e=>e.isIntersecting&&e.target.classList.add('in')));$$('.rv').forEach(e=>o.observe(e))}else $$('.rv').forEach(e=>e.classList.add('in'));
+
+const spy=()=>{$('#bar').style.width=scrollY/(document.body.scrollHeight-innerHeight)*100+'%';
+let id='home';$$('section').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight/2)id=s.id});
+$$('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+id))};
+addEventListener('scroll',spy,{passive:true});spy();
+
+$('#pw').oninput=e=>{const v=e.target.value;
+let n=[v.length>=8,v.length>=14,/[a-z]/.test(v)&&/[A-Z]/.test(v),/\d/.test(v),/[^A-Za-z0-9]/.test(v)].filter(Boolean).length;
+if(/password|1234|qwerty/i.test(v))n=Math.min(n,1);
+$('#meter').value=n;$('#verdict').textContent=!v?'Type to check.':n<3?'Weak: make it longer and less predictable.':n<5?'Fair: a longer passphrase is better.':'Looks strong. Never reuse it, and turn on two-step sign-in.'};
+
+const CMDS={help:'about, skills, projects, contact, clear',about:'Mahir Melkamzer, founder of WILLIAM TECH.',skills:'HTML, CSS, JavaScript, GitHub, AI tools, security basics.',projects:'Marvel Language Academy, William Website Shop, Older William Developer.',contact:'Telegram: @Alven91'};
+$('#cmd').onkeydown=e=>{if(e.key!=='Enter')return;const c=e.target.value.trim().toLowerCase();e.target.value='';
+$('#out').textContent=c==='clear'?'':'> '+c+'\n'+(Object.hasOwn(CMDS,c)?CMDS[c]:'Unknown command. Type help.')};
+</script>
+</body>
+</html>
